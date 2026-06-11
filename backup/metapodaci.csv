@@ -1,0 +1,10 @@
+kolona,opis,jedinica,izvor
+appid,Jedinstveni ID igre na Steam-u,ceo broj,Steam Web API
+name,Naziv igre,tekst,Steam Web API
+playtime_forever,Ukupno vreme igranja,minuti,Steam Web API
+sati,Vreme igranja preracunato u sate,sati,izvedeno
+status,Stanje igre (backlog/u toku/zavrseno/napusteno),kategorija,izvedeno/rucni unos
+zanr,Glavni zanr igre,kategorija,Steam Store API
+ocena,Licna ocena korisnika,1-10,rucni unos
+tagovi,Licni tagovi,tekst,rucni unos
+beleska,Licna beleska,tekst,rucni unos
