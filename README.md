@@ -44,20 +44,7 @@ Skladištenje (Preserve) → Pretraga (Discover) → Integracija → Analiza
 
 6. Pokreni sve ćelije redom (Run All).
 
-## Struktura projekta
-
-```
-.
-├── steam_biblioteka.ipynb   # glavni notebook
-├── requirements.txt         # Python zavisnosti
-├── .gitignore
-└── README.md
-```
 
 ## Tehnologije
 
 Python, pandas, requests, matplotlib, SQLite (sqlite3).
-
-## Napomena o privatnosti
-
-API ključ i SteamID su lični podaci. Ne postavljaj ih na GitHub — drži ih samo u svojoj lokalnoj kopiji notebooka. Generisana baza (`*.db`) i backup CSV fajlovi su izuzeti preko `.gitignore`.
